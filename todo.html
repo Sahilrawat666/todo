@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div>
+          <h1>To-Do List</h1>
+          <p class="lead">Simple, keyboard-friendly & persistent.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="add-row">
+          <input
+            id="new-todo"
+            type="text"
+            placeholder="e.g. Finish project README"
+          />
+          <button id="add-btn" class="btn btn-primary">Add</button>
+          <button id="clear-completed" class="btn btn-ghost">
+            Clear completed
+          </button>
+        </div>
+
+        <ul id="todos" class="todo-list"></ul>
+
+        <div class="footer-bar">
+          <div class="filters">
+            <button class="btn btn-ghost filter" data-filter="all">All</button>
+            <button class="btn btn-ghost filter" data-filter="active">
+              Active
+            </button>
+            <button class="btn btn-ghost filter" data-filter="completed">
+              Completed
+            </button>
+          </div>
+          <div class="count" id="count">0 items</div>
+        </div>
+      </section>
+
+      <footer>
+        Tip: press <kbd>Enter</kbd> to add, <kbd>Esc</kbd> to clear the input.
+      </footer>
+    </div>
+
+    <script src="todo.js"></script>
+  </body>
+</html>
